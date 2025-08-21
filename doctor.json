@@ -1,0 +1,123 @@
+{
+
+  "resourceType": "ValueSet",
+
+  "url": "http://example.com/fhir/ValueSet/subspecialties",
+
+  "version": "1.0.0",
+
+  "name": "MedicalSubspecialties",
+
+  "title": "Medical Subspecialties",
+
+  "status": "active",
+
+  "expansion": {
+
+    "identifier": "urn:uuid:abcdef12-3456-7890-abcd-ef1234567890",
+
+    "timestamp": "2025-08-21T16:30:00+00:00",
+
+    "total": 50,
+
+    "offset": 0,
+
+    "contains": [
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "cardio_interventional", "display": "Interventional Cardiology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "cardio_electrophysiology", "display": "Cardiac Electrophysiology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "cardio_heart_failure", "display": "Heart Failure & Transplant Cardiology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "gastric_hepatology", "display": "Hepatology (Transplant Hepatology)" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "derma_cosmetic", "display": "Cosmetic Dermatology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "derma_mohs", "display": "Mohs Surgery" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "endo_pediatric", "display": "Pediatric Endocrinology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "oncology_radiation", "display": "Radiation Oncology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "oncology_surgical", "display": "Surgical Oncology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "infx_peds", "display": "Pediatric Infectious Disease" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "renal_transplant", "display": "Transplant Nephrology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "pulmo_critical", "display": "Pulmonary & Critical Care" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "rheum_immunology", "display": "Clinical Immunology / Rheumatology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "peds_cardiology", "display": "Pediatric Cardiology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "peds_neonatology", "display": "Neonatology / Perinatology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "peds_oncology", "display": "Pediatric Oncology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "peds_rheumatology", "display": "Pediatric Rheumatology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "psych_child_adol", "display": "Child and Adolescent Psychiatry" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "psych_forensic", "display": "Forensic Psychiatry" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "psy_addiction", "display": "Addiction Medicine (Psychiatry)" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "psy_perinatal", "display": "Perinatal Psychiatry" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "rad_interventional", "display": "Interventional Radiology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "rad_neuro", "display": "Neuroradiology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "rad_musculoskeletal", "display": "Musculoskeletal Radiology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "uro_pediatric", "display": "Pediatric Urology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "uro_oncology", "display": "Urologic Oncology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "obgyn_mfm", "display": "Maternal-Fetal Medicine" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "obgyn_reproend", "display": "Reproductive Endocrinology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "pedi_emergency", "display": "Pediatric Emergency Medicine" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "intmed_critical_care", "display": "Critical Care Medicine" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "intmed_gi", "display": "Gastroenterology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "intmed_onco", "display": "Oncology / Hematology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "intmed_endocrine", "display": "Endocrinology, Diabetes & Metabolism" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "ent_head_neck_surgery", "display": "Head and Neck Surgery (ENT)" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "ent_otology", "display": "Otology / Neurotology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "ent_rhinology", "display": "Rhinology" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "ortho_spine", "display": "Spine Surgery" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "ortho_hip_knee", "display": "Hip / Knee Surgery" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "ortho_hand", "display": "Hand Surgery" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "ortho_sports", "display": "Sports Medicine (Ortho)" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "surg_trauma", "display": "Trauma Surgery" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "surg_colorectal", "display": "Colorectal Surgery" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "surg_transplant", "display": "Transplant Surgery" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "anest_critical", "display": "Anesthesiology Critical Care Medicine" },
+
+      { "system": "http://example.com/fhir/subspecialties", "code": "emergency_medical_services", "display": "Emergency Medical Services" }
+
+    ]
+
+  }
+
+}
+
+ 
